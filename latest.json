@@ -1,6 +1,6 @@
 {
-  "releaseSequence": 2,
-  "archiveURL": "https://oquera.github.io/postallookup-datasets/releases/000002/postal-dataset.zip",
-  "size": 18519008,
-  "sha256": "32273d8a2e042f2c07dfa10a10a574b8eb37fe10b986932bb6652b7fe3126305"
+  "releaseSequence": 3,
+  "archiveURL": "https://oquera.github.io/postallookup-datasets/releases/000003/postal-dataset.zip",
+  "size": 18183354,
+  "sha256": "9ebade25d5671514c595ba25d6d9c51252e1d76d7698c0104b4f159072adab58"
 }
